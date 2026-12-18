@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "catia-plastic-engineering": {
+      "command": "C:\\path\\catia-plastic-engineering-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\path\\catia-plastic-engineering-mcp\\server.py"],
+      "env": {"SI_ENABLE_WRITES": "0"}
+    }
+  }
+}
